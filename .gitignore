@@ -1,0 +1,68 @@
+
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+pnpm-lock.yaml  # Committed, ignore other PNPM state
+
+# Production / build
+dist/
+build/
+
+# Vite
+.cache/
+.vite/
+
+# Logs / diagnostics
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment variables
+.env*
+!.env.example
+
+# Runtime data
+pnpm-store/
+*.local
+
+# Coverage directory used by tools like istanbul
+coverage/
+
+
+
+# Optional REPL history
+.node_repl_history
+
+
+
+# parcel-bundler cache (https://parceljs.org/)
+.cache
+.parcel-cache
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE / Editor
+.vscode/settings.json
+.idea/
+.project
+.classpath
+.c9/
+*.swp
+*.swo
+*~
+
+# Temporary files
+tmp/
+temp/
